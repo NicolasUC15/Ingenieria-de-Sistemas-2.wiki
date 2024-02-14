@@ -5,9 +5,9 @@ Modelo Conceptual
 ----
 Analisis
 * [Requerimientos](Requerimientos)
-* Casos de Uso
-* Historia de usuario
+* [Casos de Uso](Casos-de-uso)
+* [Historia de usuario](Historia-de-usuario)
 ----
 Diseño UML de la solución
-* Diseño UML de la solución
+* [Diseño UML de la solución](Diseño-UML-de-la-solución)
 
