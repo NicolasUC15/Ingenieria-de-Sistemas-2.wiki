@@ -1,10 +1,4 @@
-<html>
-<body>
-<!--StartFragment-->
-Código | Descripción | Rol | Usuario Funcional
--- | -- | -- | --
-< <RQ - ##> > | < < Detalle qué, quien y cómo > > | < < Rol que ejecuta > > | @Usuario funcional
-
-<!--EndFragment-->
-</body>
-</html>
+| Integrantes| Correo | Rol |
+|-----|-----|-----|
+| Arandia Rojas Nicolas | narandiar@ucentral.edu.co | Desarrollador |
+| Segura Lopez Daniel | narandiar@ucentral.edu.co | Desarrollador |
